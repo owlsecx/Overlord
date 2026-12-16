@@ -18,20 +18,19 @@
 
 ## 📌 Overview
 
-
-Overlord is a command-and-control orchestration framework for authorized red-team operations that coordinates tasking and results across simulated agents. It manages listeners, queues operator commands and aggregates responses in a single console. It is intended strictly for authorized adversary-simulation on systems you own or are permitted to test.
+Overlord is an SMB enumeration and analysis framework for authorised assessments of Windows and Samba hosts. A quick scan checks connectivity, the operating system and SMB versions; a full scan also enumerates users, groups, shares and the password policy. It tests for null sessions, guest access, SMBv1, missing SMB signing, writable shares and anonymous named-pipe enumeration, scores the overall risk, maps every finding to MITRE ATT&CK with remediation advice, and saves HTML, JSON and CSV reports that can be compared between scans.
 
 ---
 
 ## ✨ Features
 
-
-- Orchestration of operator tasking across managed agents/listeners
-- Command queueing and result aggregation in one console
-- Listener/session management for simulated engagements
-- Structured logging of operations for after-action review
-- Configurable, authorization-gated operation workflow
-- Offline --self-test for safe verification
+- Quick scan (connectivity, OS, SMB versions) and full scan (users, groups, shares, password policy)
+- Detection of null sessions, guest access, SMBv1, missing SMB signing, writable shares and anonymous pipe enumeration
+- Risk score with MITRE ATT&CK mapping, CVE references and remediation for every finding
+- Scan profiles from cautious (2 threads, 2 s delay, no write test) to thorough (8 threads, full tests)
+- Optional `nmblookup`, `nbtscan`, `nmap` and `enum4linux` integration
+- HTML, JSON and CSV reports; browse saved reports and diff two scans side by side
+- Offline `--self-test`
 
 ---
 
@@ -39,6 +38,8 @@ Overlord is a command-and-control orchestration framework for authorized red-tea
 
 - **Linux**
 - **No Python installation needed** — runs as a standalone executable
+- Samba client tools: `smbclient` and `rpcclient` (`sudo apt install smbclient samba-common-bin`)
+- Optional: `nmblookup`, `nbtscan`, `nmap`, `enum4linux`
 
 ---
 

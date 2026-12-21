@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Overlord
+GenericName=SMB Enumeration Framework
+Comment=Authorized SMB enumeration with MITRE ATT&CK risk scoring (null-session audit, lab defaults)
+Exec=x-terminal-emulator -e bash -c "sudo /usr/bin/Overlord; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OScan;
+Keywords=Overlord;owlsec;smb;enum;mitre;scan;
+StartupNotify=true

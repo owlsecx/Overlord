@@ -8,7 +8,7 @@ version = "1.0"
 description = "Advanced SMB enumeration framework for authorized assessments — modular scanners (connectivity, NetBIOS, null-session, OS/domain info, user/group enumeration, password policy, shares, SMB version, optional nmap), a weighted risk-scoring engine with MITRE ATT&CK tagging, stealth/balanced/aggressive modes, multi-target (CIDR / IP list) scanning, report diff, and HTML / JSON / CSV / TXT export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["smb", "enumeration", "mitre-attack", "risk-scoring", "netbios", "null-session", "pentest", "owlsec"]
 classifiers = [
